@@ -15,6 +15,7 @@ The repository records what changed, what passed validation and what the project
 - [[Drawing-Track-Without-Solids]] — why Phase 5 chose a Coin-based view, and what it took to make a visible line selectable and editable in FreeCAD.
 - [[The-Clothoid-That-Passed-Its-Test]] — a transition calculation whose original test agreed with the mistake.
 - [[Chairs-Drawings-And-Provenance]] — the chair generator, the LMS prototype and the problem of establishing source geometry.
+- [[The-Worktree-That-Looked-Empty]] — how merged work, ignored files, stashes and backups changed the recovery process.
 
 Other stories still need writing: undo and recovery, export, turnouts, sleeper arrangements, direct exterior-shell construction and the owner's experimental automated sleeper lacing.
 
