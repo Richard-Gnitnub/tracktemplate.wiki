@@ -1,6 +1,6 @@
 # Development timeline: the first experiments to October 2026
 
-**Snapshot: 23 October 2026.** This is an interpretive history, not a live project dashboard. Current authority remains with the [Project Plan](https://github.com/Richard-Gnitnub/tracktemplate/blob/main/reference/PROJECT_PLAN.md) and its linked evidence.
+**Snapshot: 23 October 2026.** This page records what we know about the development sequence. The [Project Plan](https://github.com/Richard-Gnitnub/tracktemplate/blob/main/reference/PROJECT_PLAN.md) and its linked evidence own the live status.
 
 Dates from the formal phase programme below come from repository records. Pre-programme events are **owner recollections awaiting corroboration**.
 
@@ -28,25 +28,25 @@ See [[Origins]] for the provisional early story.
 
 Phase completion only means the specified criteria were met. It is not interchangeable with production clearance, full product parity or release readiness.
 
-## The moments between the milestones
+## What happened between the milestones
 
 ### July: a convincing picture can still be wrong
 
 [PR #4](https://github.com/Richard-Gnitnub/tracktemplate/pull/4) records a useful correction during the transition-preview work. Review found that an interior station had been treated as a complete shorter clothoid. The implementation and its contributing test oracle were corrected against independently evaluated analytical coordinates.
 
-**Lesson:** matching endpoints and displaying a plausible curve do not establish that the geometry between them is right.
+The endpoints matched and the curve looked plausible. Neither was enough to prove the geometry between them.
 
 ### July–August: a light view with real railway identity
 
 Phase 5 explored a Coin representation derived from railway state. [PR #6](https://github.com/Richard-Gnitnub/tracktemplate/pull/6) demonstrated a bounded real-GUI display without creating a FreeCAD Part shape. [PR #7](https://github.com/Richard-Gnitnub/tracktemplate/pull/7) then tested mouse-driven selection and mapping back to stable domain identities.
 
-**Revelation:** the visible element need not *be* the authoritative railway object. This opened a route to lighter editing, though the initial prototype did not prove every later display and editing workflow.
+The useful distinction was that the visible line could represent a railway object without becoming the railway object itself. It suggested a way to keep routine editing light. The initial prototype still had much more to prove; see [[Drawing-Track-Without-Solids]].
 
 ### September: deciding not to call unfinished performance work complete
 
 Phase 6 delivered important exact-validation and failure-safe export evidence. The required end-to-end resource improvement, however, was not shown. Decision D-P6-008 preserved the unfinished performance obligation for Phase 10 beta acceptance instead of stretching a narrower benchmark into a broader claim.
 
-**Lesson:** correct output and improved performance are separate engineering results. See the [Phase 6 close-out](https://github.com/Richard-Gnitnub/tracktemplate/blob/main/reference/history/phase-closeouts/PHASE6_CLOSEOUT.md).
+The team could demonstrate correct output without demonstrating the required performance improvement. The [Phase 6 close-out](https://github.com/Richard-Gnitnub/tracktemplate/blob/main/reference/history/phase-closeouts/PHASE6_CLOSEOUT.md) preserves the distinction.
 
 ### September–October: railway behaviour crosses the modular boundary
 
@@ -60,7 +60,7 @@ Phase 9A accepted a procedural chair architecture and bounded S1 reference-only 
 
 The retained LMS development chair had passing native checks, but the full validation suite reported a **STEP reload failure** at the October snapshot. STEP output, physical fit, rights and production clearance had not been accepted.
 
-**Lesson:** a procedural result, an accurate prototype dimension, a comparison with Templot and a cleared manufacturing package are different claims. See [Phase 9A](https://github.com/Richard-Gnitnub/tracktemplate/blob/main/reference/history/phase-closeouts/PHASE9A_CLOSEOUT.md), [Phase 9B evidence](https://github.com/Richard-Gnitnub/tracktemplate/blob/main/reference/current/PHASE_EVIDENCE.md) and [Provenance](https://github.com/Richard-Gnitnub/tracktemplate/blob/main/reference/PROVENANCE.md).
+A procedural result, an accurate prototype dimension, a comparison with Templot and a cleared manufacturing package each need their own evidence. See [Phase 9A](https://github.com/Richard-Gnitnub/tracktemplate/blob/main/reference/history/phase-closeouts/PHASE9A_CLOSEOUT.md), [Phase 9B evidence](https://github.com/Richard-Gnitnub/tracktemplate/blob/main/reference/current/PHASE_EVIDENCE.md) and [Provenance](https://github.com/Richard-Gnitnub/tracktemplate/blob/main/reference/PROVENANCE.md).
 
 ## Stories not yet fully reconstructed
 
@@ -73,4 +73,4 @@ The retained LMS development chair had passing native checks, but the full valid
 
 The accepted programme placed workbench integration and beta Addon packaging in Phase 10, followed by stabilisation and release qualification in Phase 11. Neither phase had started at the 23 October snapshot. Later pages should be added when outcomes are actually evidenced and accepted, not predicted.
 
-This history will grow both backwards, as early artefacts are found, and forwards, as new work happens. It should preserve uncertainty and abandoned ideas rather than rewriting everything as an inevitable path to success.
+We will add earlier artefacts when we find them, including work that led nowhere.
