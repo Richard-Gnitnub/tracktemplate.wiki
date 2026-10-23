@@ -34,7 +34,7 @@ Phase completion only means the specified criteria were met. It is not interchan
 
 [PR #4](https://github.com/Richard-Gnitnub/tracktemplate/pull/4) records a useful correction during the transition-preview work. Review found that an interior station had been treated as a complete shorter clothoid. The implementation and its contributing test oracle were corrected against independently evaluated analytical coordinates.
 
-The endpoints matched and the curve looked plausible. Neither was enough to prove the geometry between them.
+The endpoints matched, but that did not prove the geometry between them. See [[The-Clothoid-That-Passed-Its-Test]] for the calculation and why the first test missed it.
 
 ### July–August: a light view with real railway identity
 
@@ -60,7 +60,7 @@ Phase 9A accepted a procedural chair architecture and bounded S1 reference-only 
 
 The retained LMS development chair had passing native checks, but the full validation suite reported a **STEP reload failure** at the October snapshot. STEP output, physical fit, rights and production clearance had not been accepted.
 
-A procedural result, an accurate prototype dimension, a comparison with Templot and a cleared manufacturing package each need their own evidence. See [Phase 9A](https://github.com/Richard-Gnitnub/tracktemplate/blob/main/reference/history/phase-closeouts/PHASE9A_CLOSEOUT.md), [Phase 9B evidence](https://github.com/Richard-Gnitnub/tracktemplate/blob/main/reference/current/PHASE_EVIDENCE.md) and [Provenance](https://github.com/Richard-Gnitnub/tracktemplate/blob/main/reference/PROVENANCE.md).
+A procedural result, an accurate prototype dimension, a comparison with Templot and a cleared manufacturing package each need their own evidence. The story is in [[Chairs-Drawings-And-Provenance]]; the primary records are [Phase 9A](https://github.com/Richard-Gnitnub/tracktemplate/blob/main/reference/history/phase-closeouts/PHASE9A_CLOSEOUT.md), [Phase 9B evidence](https://github.com/Richard-Gnitnub/tracktemplate/blob/main/reference/current/PHASE_EVIDENCE.md) and [Provenance](https://github.com/Richard-Gnitnub/tracktemplate/blob/main/reference/PROVENANCE.md).
 
 ## Stories not yet fully reconstructed
 
