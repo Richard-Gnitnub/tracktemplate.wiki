@@ -12,6 +12,7 @@ The repository records what changed, what passed validation and what the project
 
 - [[Origins]] — the early CADQuery work, the Lazarus detour, the FreeCAD macro and Templot's influence.
 - [[When-The-Macro-Outgrew-Itself]] — the move from LLM chat and copy-and-paste coding towards agents, recovery procedures and repository skills.
+- [[When-The-Agents-Went-In-Circles]] — why Chief of Staff and Continue were developed, and how the repair limit became a proper stop rule.
 - [[Development-Timeline]] — a chronological account of the accepted phases, revealing experiments and unresolved problems, with links to the original evidence.
 - [[Drawing-Track-Without-Solids]] — why Phase 5 chose a Coin-based view, and what it took to make a visible line selectable and editable in FreeCAD.
 - [[The-Clothoid-That-Passed-Its-Test]] — a transition calculation whose original test agreed with the mistake.
