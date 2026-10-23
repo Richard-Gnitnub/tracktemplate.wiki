@@ -16,11 +16,13 @@ The repository records what changed, what passed validation and what the project
 - [[Context-Windows-and-the-Cost-of-Chatter]] — how context recovery, skill discovery and Caveman grew out of expensive early Codex sessions.
 - [[Development-Timeline]] — a chronological account of the accepted phases, revealing experiments and unresolved problems, with links to the original evidence.
 - [[Drawing-Track-Without-Solids]] — why Phase 5 chose a Coin-based view, and what it took to make a visible line selectable and editable in FreeCAD.
+- [[Getting-the-Curves-and-the-Gaps-Right]] — railway calculations for easements, parallel tracks, crossovers and the gaps between them.
 - [[The-Clothoid-That-Passed-Its-Test]] — a transition calculation whose original test agreed with the mistake.
+- [[Why-I-Wanted-Automated-Sleeper-Lacing]] — why the timbering detail matters, and what the experiments have yet to prove.
 - [[Chairs-Drawings-And-Provenance]] — the chair generator, the LMS prototype and the problem of establishing source geometry.
 - [[The-Worktree-That-Looked-Empty]] — how merged work, ignored files, stashes and backups changed the recovery process.
 
-Other stories still need writing: undo and recovery, export, turnouts, sleeper arrangements, direct exterior-shell construction and the owner's experimental automated sleeper lacing.
+Other stories still need writing: undo and recovery, export, turnouts, fuller sleeper-arrangement research and direct exterior-shell construction.
 
 ## What the architecture tries to preserve
 
