@@ -13,8 +13,10 @@ The repository records what changed, what passed validation and what the project
 - [[Origins]] — the early CADQuery work, the Lazarus detour, the FreeCAD macro and Templot's influence.
 - [[Development-Timeline]] — a chronological account of the accepted phases, revealing experiments and unresolved problems, with links to the original evidence.
 - [[Drawing-Track-Without-Solids]] — why Phase 5 chose a Coin-based view, and what it took to make a visible line selectable and editable in FreeCAD.
+- [[The-Clothoid-That-Passed-Its-Test]] — a transition calculation whose original test agreed with the mistake.
+- [[Chairs-Drawings-And-Provenance]] — the chair generator, the LMS prototype and the problem of establishing source geometry.
 
-Other stories still need writing: undo and recovery, export, railway geometry, turnouts, sleeper arrangements, procedural chairs, historical drawings and the owner's experimental automated sleeper lacing.
+Other stories still need writing: undo and recovery, export, turnouts, sleeper arrangements, direct exterior-shell construction and the owner's experimental automated sleeper lacing.
 
 ## What the architecture tries to preserve
 
