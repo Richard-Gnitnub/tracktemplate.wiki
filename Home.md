@@ -1,33 +1,34 @@
-# TrackTemplate: the engineering journey
+# TrackTemplate: how we got here
 
-*An evolving history of an experimental FreeCAD workbench for model railway track.*
+*Notes from building an experimental FreeCAD workbench for model railway track.*
 
 **Historical snapshot: 23 October 2026.** This wiki is a retrospective account, not a release guide or a live engineering-status record.
 
-TrackTemplate grew from exploratory work on railway geometry into a much larger attempt to make model railway track editable, inspectable and eventually manufacturable inside FreeCAD. Along the way there have been useful experiments, awkward failures, changing assumptions and those satisfying moments when a difficult idea finally worked.
+The project started with experiments in railway geometry. By July 2026, those experiments had grown into a substantial FreeCAD macro. It could do useful work, but railway calculations, display, document handling and export had become difficult to separate. TrackTemplate grew out of the decision to keep the behaviour we valued and rebuild the software around it.
 
-The repository records what changed, what passed validation and what the project owner accepted. This wiki preserves the other half of the story: **what we thought, why we tried it, what surprised us and what we learnt**.
+The repository records what changed, what passed validation and what the project owner accepted. Here we can record why we tried something, what broke, which assumptions changed and the occasional surprise that made the next step possible.
 
 ## Begin here
 
 - [[Origins]] — the early CADQuery work, the Lazarus detour, the FreeCAD macro and Templot's influence.
 - [[Development-Timeline]] — a chronological account of the accepted phases, revealing experiments and unresolved problems, with links to the original evidence.
+- [[Drawing-Track-Without-Solids]] — why Phase 5 chose a Coin-based view, and what it took to make a visible line selectable and editable in FreeCAD.
 
-These three pages are a starting point. Future stories can cover the lightweight Coin display, undo and recovery, export, railway geometry, turnouts, sleeper arrangements, procedural chairs, historical drawings and the owner's experimental automated sleeper lacing.
+Other stories still need writing: undo and recovery, export, railway geometry, turnouts, sleeper arrangements, procedural chairs, historical drawings and the owner's experimental automated sleeper lacing.
 
-## The idea that runs through the project
+## What the architecture tries to preserve
 
-TrackTemplate is not intended merely to draw something that looks like track. The aim is to keep **railway intent** — parameters, alignments, relationships, identities, construction rules and decisions — so that the displayed or manufactured geometry can be derived from it.
+TrackTemplate keeps **railway intent**: parameters, alignments, relationships, identities, construction rules, decisions and production intent. The screen image and manufactured geometry are generated from that information.
 
 The original FreeCAD macro demonstrated useful capability, but it also gathered railway calculations, document objects, visual display, exact geometry, persistence and export into one increasingly resource-intensive implementation.
 
-That led to a turning point. The accepted architecture separates authoritative railway state and analysis from disposable views and exact shapes. Routine editing is intended to use a light Coin-based 2D or pseudo-2D representation; exact geometry is constructed when explicitly needed for inspection, validation or output.
+The accepted architecture separates authoritative railway state and analysis from disposable views and exact shapes. Routine editing is intended to use a light Coin-based 2D or pseudo-2D representation; exact geometry is constructed when explicitly needed for inspection, validation or output.
 
 The [Product Vision](https://github.com/Richard-Gnitnub/tracktemplate/blob/main/reference/PRODUCT_VISION.md) explains the intended workbench. The [Architecture](https://github.com/Richard-Gnitnub/tracktemplate/blob/main/reference/ARCHITECTURE.md) explains its technical direction. They do not imply that every intended capability is already implemented.
 
 ## The failures belong here too
 
-Some of the most useful lessons came from an approach that could not be made to work, a convincing-looking shape that was mathematically wrong, an export that failed to reload, or a performance result that did not meet the requirement.
+The history includes a route that would not run on the owner's Linux setup, a convincing-looking clothoid with incorrect interior geometry, an export that failed to reload and a performance result that did not meet the requirement.
 
 We want to record those honestly, without turning the wiki into a second acceptance register. Historical articles will distinguish:
 
@@ -36,7 +37,7 @@ We want to record those honestly, without turning the wiki into a second accepta
 - **Retrospective interpretation:** why an event seems important now.
 - **Open question:** a missing date, source or explanation that still needs checking.
 
-An entry can remain a good story even when some details are uncertain. Inventing those details would make it a poorer history.
+If we cannot find the date or the original file, we will say so.
 
 ## Where things stood at this snapshot
 
@@ -53,5 +54,3 @@ The wiki explains and links to the authoritative material; it does not replace i
 - [Source Provenance](https://github.com/Richard-Gnitnub/tracktemplate/blob/main/reference/PROVENANCE.md) and [Licensing Boundaries](https://github.com/Richard-Gnitnub/tracktemplate/blob/main/reference/LICENSING_BOUNDARIES.md).
 
 Templot, Martin Wynne and the OpenTemplot contributors deserve clear acknowledgement. TrackTemplate is a separate, Templot-influenced experimental project; that does not imply endorsement, parity or clearance to redistribute every source-derived drawing or output. Third-party images and drawings require a rights check before publication.
-
-*The best version of this history will grow as older files, photographs, conversations and personal recollections are recovered.*
