@@ -1,0 +1,3 @@
+**TrackTemplate** · [[Home]] · [Project Plan](https://github.com/Richard-Gnitnub/tracktemplate/blob/main/reference/PROJECT_PLAN.md) · [Capability Matrix](https://github.com/Richard-Gnitnub/tracktemplate/blob/main/reference/CAPABILITY_MATRIX.md) · [Provenance](https://github.com/Richard-Gnitnub/tracktemplate/blob/main/reference/PROVENANCE.md) · [Licensing](https://github.com/Richard-Gnitnub/tracktemplate/blob/main/reference/LICENSING_BOUNDARIES.md)
+
+*Development history, including experiments that did not reach acceptance. For current capability and release status, see the repository records. TrackTemplate is an independent project influenced by Templot; no endorsement by Martin Wynne or OpenTemplot is implied.*
