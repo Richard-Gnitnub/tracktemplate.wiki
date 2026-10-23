@@ -14,6 +14,8 @@ The repository records what changed, what passed validation and what the project
 - [[When-The-Macro-Outgrew-Itself]] — the move from LLM chat and copy-and-paste coding towards agents, recovery procedures and repository skills.
 - [[When-The-Agents-Went-In-Circles]] — why Chief of Staff and Continue were developed, and how the repair limit became a proper stop rule.
 - [[Context-Windows-and-the-Cost-of-Chatter]] — how context recovery, skill discovery and Caveman grew out of expensive early Codex sessions.
+- [[When-Every-Change-Became-a-Documentation-Job]] — how we stopped Codex rewriting the reference library after every small change.
+- [[Getting-the-Words-to-Stop-Moving]] — ASD-STE100, technical terminology, writing loops and the cost of teaching Codex to stop.
 - [[Development-Timeline]] — a chronological account of the accepted phases, revealing experiments and unresolved problems, with links to the original evidence.
 - [[Drawing-Track-Without-Solids]] — why Phase 5 chose a Coin-based view, and what it took to make a visible line selectable and editable in FreeCAD.
 - [[Getting-the-Curves-and-the-Gaps-Right]] — railway calculations for easements, parallel tracks, crossovers and the gaps between them.
