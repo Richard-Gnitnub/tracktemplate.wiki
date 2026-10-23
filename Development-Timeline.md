@@ -67,7 +67,7 @@ A procedural result, an accurate prototype dimension, a comparison with Templot 
 - **Automated sleeper lacing.** The owner described this as a particularly satisfying recent modification in October 2026. We still need the exact source, screenshot, date and validation before assigning an accepted capability status.
 - **Direct exterior-shell chair construction.** The project considered shared-topology surface assembly rather than depending on a large Boolean union. We must separate proposal review from what was actually built and tested.
 - **From scans and historical drawings to parameters.** Reverse-engineering reference geometry into editable railway definitions remains experimental. A scan is evidence, not automatically an authoritative chair definition.
-- **Learning to recover safely.** The [Learning from Experience](https://github.com/Richard-Gnitnub/tracktemplate/blob/main/reference/LEARNING_FROM_EXPERIENCE.md) ledger contains useful accounts of testing, recovery, worktrees and failure classification that deserve accessible case studies.
+- **Learning to recover safely.** [[The-Worktree-That-Looked-Empty]] covers the PyCharm alignment, stash and worktree-retirement incidents. The [Learning from Experience](https://github.com/Richard-Gnitnub/tracktemplate/blob/main/reference/LEARNING_FROM_EXPERIENCE.md) ledger still contains other testing and failure-classification stories worth reconstructing.
 
 ## After this snapshot
 
