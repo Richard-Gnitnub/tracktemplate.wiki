@@ -34,6 +34,8 @@ As capability grew, domain rules, FreeCAD document management, display, exact sh
 
 The macro proved that useful railway calculations and workflows worked in FreeCAD. The difficulty was moving them into smaller components without changing their results.
 
+**Owner recollection, 23 October 2026:** the resource demands were accompanied by a cumbersome development process, with different iterations of code copied from LLM chats. The owner’s subsequent interest in agentic coding, context recovery and progressive disclosure is recorded in [[When-The-Macro-Outgrew-Itself]].
+
 ## Templot source and provenance
 
 The legacy macro is **source-informed**, not documented as a clean-room implementation. The project's [Provenance record](https://github.com/Richard-Gnitnub/tracktemplate/blob/main/reference/PROVENANCE.md) identifies explicit references to Templot5 revision 556b source files and routines involving switches, mathematics, timbering, chairs and DXF.
