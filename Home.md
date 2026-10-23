@@ -30,7 +30,7 @@ The [Product Vision](https://github.com/Richard-Gnitnub/tracktemplate/blob/main/
 
 ## The failures belong here too
 
-The history includes a route that would not run on the owner's Linux setup, a convincing-looking clothoid with incorrect interior geometry, an export that failed to reload and a performance result that did not meet the requirement.
+The history includes a route that would not run on the owner's Linux setup, a clothoid sampling error that survived its first test, an export that failed to reload and a performance result that did not meet the requirement.
 
 We want to record those honestly, without turning the wiki into a second acceptance register. Historical articles will distinguish:
 
