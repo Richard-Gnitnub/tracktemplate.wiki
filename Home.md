@@ -22,6 +22,7 @@ The repository records what changed, what passed validation and what the project
 - [[The-Clothoid-That-Passed-Its-Test]] — a transition calculation whose original test agreed with the mistake.
 - [[Why-I-Wanted-Automated-Sleeper-Lacing]] — why the timbering detail matters, and what the experiments have yet to prove.
 - [[Chairs-Drawings-And-Provenance]] — the chair generator, the LMS prototype and the problem of establishing source geometry.
+- [Engineering Lessons: Validating Chair Placement Across Curved Trackwork](https://github.com/Richard-Gnitnub/tracktemplate/wiki/Engineering%E2%80%90Lessons%E2%80%90Validating%E2%80%90Chair%E2%80%90Placement%E2%80%90Across%E2%80%90Curved%E2%80%90Trackwork) — the X1-Z rail-branch assumption that passed standalone checks but failed native source comparison.
 - [[The-Worktree-That-Looked-Empty]] — how merged work, ignored files, stashes and backups changed the recovery process.
 
 Other stories still need writing: undo and recovery, export, turnouts, fuller sleeper-arrangement research and direct exterior-shell construction.
